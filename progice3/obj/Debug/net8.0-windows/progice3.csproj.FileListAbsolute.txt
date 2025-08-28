@@ -1,0 +1,16 @@
+C:\Users\pheko\source\repos\progice3\obj\Debug\net8.0-windows\progice3.Form1.resources
+C:\Users\pheko\source\repos\progice3\obj\Debug\net8.0-windows\progice3.csproj.GenerateResource.cache
+C:\Users\pheko\source\repos\progice3\obj\Debug\net8.0-windows\progice3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pheko\source\repos\progice3\obj\Debug\net8.0-windows\progice3.AssemblyInfoInputs.cache
+C:\Users\pheko\source\repos\progice3\obj\Debug\net8.0-windows\progice3.AssemblyInfo.cs
+C:\Users\pheko\source\repos\progice3\obj\Debug\net8.0-windows\progice3.csproj.CoreCompileInputs.cache
+C:\Users\pheko\source\repos\progice3\bin\Debug\net8.0-windows\progice3.exe
+C:\Users\pheko\source\repos\progice3\bin\Debug\net8.0-windows\progice3.deps.json
+C:\Users\pheko\source\repos\progice3\bin\Debug\net8.0-windows\progice3.runtimeconfig.json
+C:\Users\pheko\source\repos\progice3\bin\Debug\net8.0-windows\progice3.dll
+C:\Users\pheko\source\repos\progice3\bin\Debug\net8.0-windows\progice3.pdb
+C:\Users\pheko\source\repos\progice3\obj\Debug\net8.0-windows\progice3.dll
+C:\Users\pheko\source\repos\progice3\obj\Debug\net8.0-windows\refint\progice3.dll
+C:\Users\pheko\source\repos\progice3\obj\Debug\net8.0-windows\progice3.pdb
+C:\Users\pheko\source\repos\progice3\obj\Debug\net8.0-windows\progice3.genruntimeconfig.cache
+C:\Users\pheko\source\repos\progice3\obj\Debug\net8.0-windows\ref\progice3.dll
